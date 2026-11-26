@@ -9,7 +9,7 @@ import LanguageSwitcher from './LanguageSwitcher'
  * ハウスルール・利用規約・プライバシーポリシーを改定したら、この文字列を新しい日付に変更する。
  * 変更すると、すべての利用者に同意画面がもう一度表示される。
  */
-export const HOUSE_RULES_VERSION = '2026-09-24'
+export const HOUSE_RULES_VERSION = '2026-11-26'
 
 const STORAGE_KEY = 'fkt7_rules_accepted'
 
