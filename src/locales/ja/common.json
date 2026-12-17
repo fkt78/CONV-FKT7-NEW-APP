@@ -108,6 +108,12 @@
       "catchphrase": "地元のいい店新発見。",
       "subtitle": "会員登録はこちら",
       "cta": "詳細を見る"
+    },
+    "youtubeChannel": {
+      "badge": "YouTube配信中",
+      "title": "コンビニの内側",
+      "subtitle": "【現役オーナーの本音】",
+      "cta": "動画を見る"
     }
   },
   "vipNews": {

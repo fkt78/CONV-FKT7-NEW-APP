@@ -64,6 +64,15 @@ const CORE_BANNER_SLIDES: BannerSlide[] = [
     href: 'https://png-hikaku-app-fkt78.web.app/',
     labelJa: 'ペンギンモバイル（格安SIM）',
   },
+  {
+    id: 'youtube-channel',
+    bgImage: '/banners/youtube-channel.webp',
+    bgPosition: 'right center',
+    i18nKey: 'banner.youtubeChannel',
+    badgeColor: '#dc2626',
+    href: 'https://www.youtube.com/channel/UCTBMHmM5Tng5xb_rNhluO6A',
+    labelJa: 'YouTube（コンビニの内側）',
+  },
 ]
 
 /** 常に先頭（インデックス0）に固定するスライド */

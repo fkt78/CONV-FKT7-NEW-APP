@@ -108,6 +108,12 @@
       "catchphrase": "Discover great local shops.",
       "subtitle": "Register as a member",
       "cta": "Learn More"
+    },
+    "youtubeChannel": {
+      "badge": "On YouTube",
+      "title": "Inside the Konbini",
+      "subtitle": "A store owner's honest stories (in Japanese)",
+      "cta": "Watch"
     }
   },
   "vipNews": {

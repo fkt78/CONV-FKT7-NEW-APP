@@ -108,6 +108,12 @@
       "catchphrase": "Khám phá cửa hàng địa phương hay.",
       "subtitle": "Đăng ký thành viên",
       "cta": "Xem chi tiết"
+    },
+    "youtubeChannel": {
+      "badge": "Trên YouTube",
+      "title": "Bên trong cửa hàng tiện lợi",
+      "subtitle": "Câu chuyện thật từ chủ cửa hàng (tiếng Nhật)",
+      "cta": "Xem video"
     }
   },
   "vipNews": {
