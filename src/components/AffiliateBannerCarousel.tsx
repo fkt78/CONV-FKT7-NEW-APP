@@ -15,8 +15,8 @@ interface BannerSlide {
   labelJa: string
 }
 
-/** 常に1番目に固定表示する、最優先バナーの id */
-const TOP_BANNER_ID = 'penguin-mobile'
+/** 先頭に固定表示するバナーの id（この順番で並ぶ） */
+const TOP_BANNER_IDS = ['youtube-channel', 'penguin-mobile']
 
 const CORE_BANNER_SLIDES: BannerSlide[] = [
   {
@@ -120,16 +120,14 @@ export default function AffiliateBannerCarousel({ inCard = false }: Props) {
       href: jobUrl,
       labelJa: '伊賀エリア3店舗 求人',
     }
-    // ペンギンモバイルを1番目に固定し、FKT Mall・求人がそれに続く
-    const topSlide = CORE_BANNER_SLIDES.find((s) => s.id === TOP_BANNER_ID)
+    // YouTube・ペンギンモバイルの順で先頭に固定し、FKT Mall・求人がそれに続く
+    const topSlides = TOP_BANNER_IDS
+      .map((id) => CORE_BANNER_SLIDES.find((s) => s.id === id))
+      .filter((s): s is BannerSlide => Boolean(s))
     const rest = shuffleBannerSlides(
-      CORE_BANNER_SLIDES.filter((s) => s.id !== TOP_BANNER_ID),
+      CORE_BANNER_SLIDES.filter((s) => !TOP_BANNER_IDS.includes(s.id)),
     )
-    // 最優先バナーが見つからない場合（削除された等）は従来どおりの並びにフォールバック
-    if (!topSlide) {
-      return [FKT_MALL_SLIDE, jobSlide, ...rest]
-    }
-    return [topSlide, FKT_MALL_SLIDE, jobSlide, ...rest]
+    return [...topSlides, FKT_MALL_SLIDE, jobSlide, ...rest]
   }, [])
   const [current, setCurrent] = useState(0)
   const [visible, setVisible] = useState(0)   // 実際に表示中のインデックス（フェード後に更新）
